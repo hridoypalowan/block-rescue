@@ -1,0 +1,6 @@
+{
+  "name": "Block Rescue",
+  "description": "A vibrant 2D cartoon sliding & rotating block puzzle game where you guide a lost puppy past hazards to its cozy red doghouse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="0.55"
+        android:scaleY="0.55"
+        android:translateX="5.4"
+        android:translateY="5.4">
+        <!-- Doghouse and paw silhouette -->
+        <path
+            android:fillColor="#FFF8E1"
+            android:pathData="M12,3L3,10h2v9c0,0.55 0.45,1 1,1h12c0.55,0 1,-0.45 1,-1v-9h2L12,3z" />
+        <path
+            android:fillColor="#E53935"
+            android:pathData="M12,2L2,9.8L3.6,11.8L12,5.3L20.4,11.8L22,9.8L12,2z" />
+        <path
+            android:fillColor="#6D4C41"
+            android:pathData="M12,13.5c-1.38,0 -2.5,1.12 -2.5,2.5V20h5v-4C14.5,14.62 13.38,13.5 12,13.5z" />
+        <path
+            android:fillColor="#FFB300"
+            android:pathData="M9.5,10.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0M14.5,10.5m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0M12,8.8m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    </group>
+</vector>

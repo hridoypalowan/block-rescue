@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Block Rescue</string>
+    <string name="game_title">BLOCK RESCUE!</string>
+    <string name="retry_label">RETRY</string>
+    <string name="hint_label">HINT</string>
+    <string name="moves_format">MOVES: %1$d / %2$d</string>
+    <string name="level_format">Level %1$d</string>
+    <string name="powerup_hammer">Hammer</string>
+    <string name="powerup_bridge">Bridge</string>
+    <string name="powerup_key">Key</string>
+    <string name="powerup_rotate">Rotate</string>
+    <string name="demo_hand_toggle">Demo Hand</string>
+    <string name="rescue_run_button">WALK PATH!</string>
+    <string name="level_select_title">Choose Rescue Level</string>
+    <string name="how_to_play_title">How to Rescue Barnaby</string>
+</resources>
